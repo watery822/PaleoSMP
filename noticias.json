@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Launcher 1.0.4",
+    "data": "28/11/2026",
+    "texto": "• Novo botão em Ajustes: Verificar atualizações. Procura na hora se tem versão nova do launcher."
+  },
+  {
     "titulo": "Copiar e colar no PDA",
     "data": "28/11/2026",
     "texto": "• Nos campos de texto: clique para pôr o cursor, arraste para selecionar, clique duplo seleciona tudo. Ctrl+C, Ctrl+V, Ctrl+X e Ctrl+A funcionam.\n• Clique duplo numa mensagem do chat ou num texto de documento copia o texto."
