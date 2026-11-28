@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Launcher 1.0.3",
+    "data": "28/11/2026",
+    "texto": "• Quando o launcher tiver versão nova, o botão vira ATUALIZAR antes de JOGAR (não precisa mais abrir duas vezes).\n• Com o launcher aberto, ele confere atualização de novo a cada 15 minutos."
+  },
+  {
     "titulo": "Atualização: mapa, Jade, JEI e telas 5x5",
     "data": "28/11/2026",
     "texto": "• JourneyMap, Jade e JEI agora vêm no pack.\n• Os pontos do seu PDA (Locais) aparecem no mapa enquanto você carrega o PDA. Perdeu o PDA, somem do mapa.\n• O minimapa some na câmera, com o PDA aberto e no zoom do terminal.\n• Mirando num terminal, impressora, tela ou moldura, o Jade mostra o que tem nela (pen drive, papel, foto...).\n• Telas e molduras agora vão até 5x5, e os blocos emendam sem borda no meio.\n• A foto pendurada não pula mais de moldura quando você coloca outra do lado.\n• Agora dá para ver os dois braços segurando o PDA, em primeira e terceira pessoa."
