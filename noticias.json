@@ -1,7 +1,22 @@
 [
   {
+    "titulo": "Atualização: mapa, Jade, JEI e telas 5x5",
+    "data": "28/11/2026",
+    "texto": "• JourneyMap, Jade e JEI agora vêm no pack.\n• Os pontos do seu PDA (Locais) aparecem no mapa enquanto você carrega o PDA. Perdeu o PDA, somem do mapa.\n• O minimapa some na câmera, com o PDA aberto e no zoom do terminal.\n• Mirando num terminal, impressora, tela ou moldura, o Jade mostra o que tem nela (pen drive, papel, foto...).\n• Telas e molduras agora vão até 5x5, e os blocos emendam sem borda no meio.\n• A foto pendurada não pula mais de moldura quando você coloca outra do lado.\n• Agora dá para ver os dois braços segurando o PDA, em primeira e terceira pessoa."
+  },
+  {
+    "titulo": "Correções do terminal",
+    "data": "28/11/2026",
+    "texto": "• Vídeo e áudio no terminal param no fim (antes ficavam repetindo).\n• O vídeo do terminal não pausa mais o que você está ouvindo/vendo no PDA.\n• Launcher 1.0.2: a atualização não trava mais logo depois de uma atualização do servidor."
+  },
+  {
+    "titulo": "Backup do PDA",
+    "data": "28/11/2026",
+    "texto": "Perdeu o PDA? Fale com um admin: os dados ficam salvos no servidor e podem voltar para um PDA novo (o perdido para de funcionar)."
+  },
+  {
     "titulo": "Bem-vindos ao launcher do PaleoSMP!",
     "data": "28/11/2026",
-    "texto": "Agora tudo atualiza sozinho: e so clicar em Jogar."
+    "texto": "Agora tudo atualiza sozinho: é só clicar em Jogar."
   }
 ]
