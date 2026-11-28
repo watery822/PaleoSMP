@@ -1,0 +1,20 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/CustomPlayerModels-1.20-0.6.27a.pw.toml"
+hash = "b0c0a87707405c64fb48e7b1b429d9c7f678cc1b848bcfd34bffaa8ab37f77dd"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-forge-1.20.1-4.8.5.pw.toml"
+hash = "12debac26e7f6d58e1d71dbc5abf489e3f4d4d16e9a6ea061c17487b7ffc0f00"
+metafile = true
+
+[[files]]
+file = "mods/pdamod-1.20.1-1.0.0.jar"
+hash = "2adcd4cfbc3e39f9639aec03bf2e866f6a5c818e9f0a6d3ad262cd47a8b6aa8f"
+
+[[files]]
+file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
+hash = "75dc582b26d8a33a58bdfdbb28fda536c58156265578bd05f9c5466a4700d4c6"
+metafile = true

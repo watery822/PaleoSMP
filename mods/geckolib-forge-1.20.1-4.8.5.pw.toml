@@ -1,0 +1,12 @@
+name = "geckolib-forge-1.20.1-4.8.5"
+filename = "geckolib-forge-1.20.1-4.8.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/dBtjgm8n/geckolib-forge-1.20.1-4.8.5.jar"
+hash-format = "sha1"
+hash = "a117dc87ce46a5ea0da0f549199d2e80e81a26fe"
+
+[update.modrinth]
+mod-id = "8BmcQJ2H"
+version = "dBtjgm8n"
