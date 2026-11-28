@@ -6,8 +6,23 @@ hash = "b0c0a87707405c64fb48e7b1b429d9c7f678cc1b848bcfd34bffaa8ab37f77dd"
 metafile = true
 
 [[files]]
+file = "mods/Jade-1.20.1-Forge-11.13.3.pw.toml"
+hash = "c6ecbd26630c09a9162716d3854dce328578a1f55937e0ee97c17cb12adbdfcb"
+metafile = true
+
+[[files]]
 file = "mods/geckolib-forge-1.20.1-4.8.5.pw.toml"
 hash = "12debac26e7f6d58e1d71dbc5abf489e3f4d4d16e9a6ea061c17487b7ffc0f00"
+metafile = true
+
+[[files]]
+file = "mods/jei-1.20.1-forge-15.20.0.134.pw.toml"
+hash = "8a27d0f5b764d559eae8d7390fcb3cef78a6be2ee8424c916db0ef45ae4027e7"
+metafile = true
+
+[[files]]
+file = "mods/journeymap-1.20.1-6.0.8-forge.pw.toml"
+hash = "3639e6b89a17e669b545051bc282873382a57e3d0773db238fdf7e8941daf24f"
 metafile = true
 
 [[files]]
