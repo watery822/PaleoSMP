@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Molduras e telas mais leves",
+    "data": "28/11/2026",
+    "texto": "• Paredes cheias de molduras e telas pesam bem menos no FPS agora."
+  },
+  {
     "titulo": "Fotos na maior moldura",
     "data": "28/11/2026",
     "texto": "• A foto pendurada agora sempre ocupa a maior moldura possível: complete um retângulo maior em volta e ela cresce junto (até 5x5).\n• Se um bloco da moldura quebrar, a foto vai para o maior pedaço que sobrou.\n• Não precisa mais tirar a foto para mudar o tamanho."
