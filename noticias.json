@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Launcher 1.0.5",
+    "data": "28/11/2026",
+    "texto": "• Agora dá para fechar o launcher com o jogo aberto: o Minecraft continua rodando."
+  },
+  {
     "titulo": "Molduras e telas mais leves",
     "data": "28/11/2026",
     "texto": "• Paredes cheias de molduras e telas pesam bem menos no FPS agora."
