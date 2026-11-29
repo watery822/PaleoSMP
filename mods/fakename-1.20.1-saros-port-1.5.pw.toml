@@ -1,0 +1,12 @@
+name = "fakename-1.20.1-saros-port-1.5"
+filename = "fakename-1.20.1-saros-port-1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/PibQ6gCq/versions/fdLju2tT/fakename-1.20.1-saros-port-1.5.jar"
+hash-format = "sha1"
+hash = "a03dcde13a61f4e5d02c289a076f3a51cbb6fbaa"
+
+[update.modrinth]
+mod-id = "PibQ6gCq"
+version = "fdLju2tT"
