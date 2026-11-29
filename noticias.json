@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Nomes de personagem na lista",
+    "data": "29/11/2026",
+    "texto": "• Corrigido: a lista de quem está jogando (no launcher e no Multiplayer) agora mostra o nome do personagem do FakeName."
+  },
+  {
     "titulo": "Launcher 1.0.9",
     "data": "29/11/2026",
     "texto": "• Embaixo do servidor agora aparece quem está jogando, com o nome do personagem (FakeName).\n• A lista do Multiplayer do Minecraft também mostra esses nomes."
