@@ -38,3 +38,7 @@ hash = "c7d3d4422bd7c88df7c7c983596cd048d491a13aca53b4b36ef856e9cb99af31"
 file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
 hash = "75dc582b26d8a33a58bdfdbb28fda536c58156265578bd05f9c5466a4700d4c6"
 metafile = true
+
+[[files]]
+file = "mods/pooltable-forge-1.20.1-1.8.0.jar"
+hash = "96f8628c264719bb4d82c97344bba3410db209a3b91370df23bba01f20865cde"
