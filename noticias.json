@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Fotos na maior moldura",
+    "data": "28/11/2026",
+    "texto": "• A foto pendurada agora sempre ocupa a maior moldura possível: complete um retângulo maior em volta e ela cresce junto (até 5x5).\n• Se um bloco da moldura quebrar, a foto vai para o maior pedaço que sobrou.\n• Não precisa mais tirar a foto para mudar o tamanho."
+  },
+  {
     "titulo": "Molduras e telas melhores",
     "data": "28/11/2026",
     "texto": "• Blocos de moldura e tela emendam sem a borda no meio: só a volta tem borda.\n• A moldura não diminui ao crescer: um 2x2 continua 2x2 até você completar o 3x2 (vale para os lados, para cima e para baixo). Pedaços que sobram depois de quebrar um bloco se juntam sozinhos.\n• O tamanho da foto fica travado quando você pendura. Para mudar: tire a foto (agachado, mão vazia), monte a moldura e pendure de novo."
