@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Launcher 1.0.7",
+    "data": "28/11/2026",
+    "texto": "• Verificar atualizações agora acha uma versão nova na hora (antes podia demorar alguns minutos)."
+  },
+  {
     "titulo": "Launcher 1.0.6",
     "data": "28/11/2026",
     "texto": "• Novo ajuste: Entrar direto no servidor ao jogar. Desmarque para abrir no menu do Minecraft.\n• O PaleoSMP agora fica salvo na lista do Multiplayer.\n• Depois de atualizar, o launcher volta a abrir sozinho (vale a partir da próxima atualização)."
