@@ -1,5 +1,9 @@
 [
   {
+    "titulo": "PDA novo com luzes de aviso",
+    "data": "29/11/2026",
+    "texto": "• O PDA ganhou um modelo novo!\n• Três luzes no PDA avisam mesmo com ele fechado: verde = mensagem nova, vermelha piscando = alarme ou laser disparado, amarela = pedido de amizade ou compartilhamento esperando.\n• Quem está perto também vê as luzes do seu PDA.\n• A tela aberta agora aparece certinha para quem olha de fora, com o verso decorado."
+  },  {
     "titulo": "Jogo mais leve",
     "data": "29/11/2026",
     "texto": "• Novos mods de desempenho: ModernFix, FerriteCore, Canary e Embeddium.\n• O jogo abre mais rápido, usa menos memória e roda com mais FPS.\n• O servidor também ficou mais leve. Nada muda na forma de jogar."
