@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Novo mod: Effortless Building",
+    "data": "29/11/2026",
+    "texto": "• O pack agora tem o Effortless Building (construção rápida: linhas, paredes, espelho...).\n• Ele só funciona no modo criativo, para a staff construir. No survival nada muda para você."
+  },
+  {
     "titulo": "Fotos e telas corrigidas",
     "data": "29/11/2026",
     "texto": "• Fotos das molduras que ficavam invisíveis para alguns jogadores agora aparecem.\n• A tela grande não gira mais quando você olha de lado ou de cima.\n• A tela do terminal não pega mais a cor escolhida no seu PDA."
