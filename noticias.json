@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Launcher 1.0.9",
+    "data": "29/11/2026",
+    "texto": "• Embaixo do servidor agora aparece quem está jogando, com o nome do personagem (FakeName).\n• A lista do Multiplayer do Minecraft também mostra esses nomes."
+  },
+  {
     "titulo": "Nomes falsos no PDA",
     "data": "29/11/2026",
     "texto": "• Novo mod: FakeName. Com ele dá para usar um nome de personagem no lugar do seu nome do Minecraft.\n• O PDA agora mostra esse nome em tudo: dono, amigos, conversas, mensagens e fotos.\n• Para pedir amizade ou mandar mensagem, vale o nome falso ou o nome do Minecraft."
