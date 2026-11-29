@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Fotos e telas corrigidas",
+    "data": "29/11/2026",
+    "texto": "• Fotos das molduras que ficavam invisíveis para alguns jogadores agora aparecem.\n• A tela grande não gira mais quando você olha de lado ou de cima.\n• A tela do terminal não pega mais a cor escolhida no seu PDA."
+  },
+  {
     "titulo": "Launcher 1.0.8",
     "data": "28/11/2026",
     "texto": "• O PaleoSMP agora fica salvo de verdade na lista do Multiplayer (antes sumia ao fechar o jogo)."
