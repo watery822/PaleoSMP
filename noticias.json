@@ -1,5 +1,9 @@
 [
   {
+    "titulo": "Jogo mais leve",
+    "data": "29/11/2026",
+    "texto": "• Novos mods de desempenho: ModernFix, FerriteCore, Canary e Embeddium.\n• O jogo abre mais rápido, usa menos memória e roda com mais FPS.\n• O servidor também ficou mais leve. Nada muda na forma de jogar."
+  },  {
     "titulo": "Novo mod: SecurityCraft + app Segurança no PDA",
     "data": "29/11/2026",
     "texto": "• Novo mod: SecurityCraft (câmeras, alarmes, lasers, portas com senha e muito mais).\n• Novo app no PDA: Segurança. Olhe para uma câmera sua e toque em Registrar; depois é só Assistir de onde estiver (mesma dimensão).\n• Alarmes e lasers seus que dispararem mandam um aviso para o PDA, com o botão Rastrear para ir até o local.\n• As transmissões com local agora têm o botão Rastrear.\n• A barra de rastreio não fica mais escondida atrás da caixa do Jade.\n• O app Segurança precisa ser liberado para funcionar."
