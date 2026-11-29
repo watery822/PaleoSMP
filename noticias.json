@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Launcher 1.0.8",
+    "data": "28/11/2026",
+    "texto": "• O PaleoSMP agora fica salvo de verdade na lista do Multiplayer (antes sumia ao fechar o jogo)."
+  },
+  {
     "titulo": "Launcher 1.0.7",
     "data": "28/11/2026",
     "texto": "• Verificar atualizações agora acha uma versão nova na hora (antes podia demorar alguns minutos)."
