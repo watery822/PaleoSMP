@@ -36,8 +36,8 @@ hash = "3639e6b89a17e669b545051bc282873382a57e3d0773db238fdf7e8941daf24f"
 metafile = true
 
 [[files]]
-file = "mods/pdamod-1.20.1-1.3.8.jar"
-hash = "647884d1e248bda6d04a1d67f66c48dff75edc0f20e0f438dc6dcfc4e0bd18ad"
+file = "mods/pdamod-1.20.1-1.4.0.jar"
+hash = "9674fce50c35312d571f873c37fd53207609cc2159d6b4b5cf8b2703ab3a8c0c"
 
 [[files]]
 file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
@@ -47,3 +47,8 @@ metafile = true
 [[files]]
 file = "mods/pooltable-forge-1.20.1-1.8.0.jar"
 hash = "96f8628c264719bb4d82c97344bba3410db209a3b91370df23bba01f20865cde"
+
+[[files]]
+file = "mods/securitycraft-1.20.1-1.10.2.1.pw.toml"
+hash = "1612067b99f02ebd71fdd741b1598894de97a7f52142cd756208f32906e9a4f8"
+metafile = true
