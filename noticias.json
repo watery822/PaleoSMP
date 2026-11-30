@@ -1,5 +1,9 @@
 [
   {
+    "titulo": "Launcher 1.0.10 com visual novo",
+    "data": "30/11/2026",
+    "texto": "• O launcher ganhou cara nova: logo, ícone e fundo com o coelho do PDA, nas cores oficiais do servidor.\n• O quadradinho da conta agora mostra o rosto da sua skin.\n• O launcher se atualiza sozinho na próxima vez que você abrir."
+  },  {
     "titulo": "Ícone do PDA corrigido",
     "data": "30/11/2026",
     "texto": "• O logo do PDA não fica mais escuro na hotbar, no inventário e nas molduras."
