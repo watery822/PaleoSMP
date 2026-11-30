@@ -1,5 +1,9 @@
 [
   {
+    "titulo": "PDA de cara nova",
+    "data": "30/11/2026",
+    "texto": "• O PDA agora usa as cores oficiais do servidor (azul e verde). Em Ajustes você ainda pode escolher outra cor de destaque.\n• Novo app Usuário: sua foto (o seu personagem, inclusive com modelo do CPM, ou uma foto da galeria, com zoom e posição), seu nome e um recado que seus amigos veem.\n• Senha: em Ajustes você pode colocar um PIN. Quem pegar o seu PDA precisa do PIN para ver qualquer coisa; você abre direto.\n• Usuário e Senha precisam ser liberados para aparecer."
+  },  {
     "titulo": "Novo app: Bússola",
     "data": "30/11/2026",
     "texto": "• O PDA ganhou a Bússola: escolha um bioma e ela acha o mais perto de você.\n• Mostra a distância, as coordenadas e uma seta apontando para lá. Dá para Rastrear e Salvar nos Locais.\n• Achou e quer outro? Toque em Procurar outro: ela não repete os que já achou.\n• Biomas de mods mostram de qual mod são, e na busca dá para filtrar com @nomedomod.\n• A Bússola precisa ser liberada para aparecer no seu PDA."
