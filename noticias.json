@@ -1,5 +1,9 @@
 [
   {
+    "titulo": "Senha liberada para todos",
+    "data": "30/11/2026",
+    "texto": "• A Senha (PIN) do PDA agora já vem em Ajustes para todo mundo, sem precisar liberar."
+  },  {
     "titulo": "PDA de cara nova",
     "data": "30/11/2026",
     "texto": "• O PDA agora usa as cores oficiais do servidor (azul e verde). Em Ajustes você ainda pode escolher outra cor de destaque.\n• Novo app Usuário: sua foto (o seu personagem, inclusive com modelo do CPM, ou uma foto da galeria, com zoom e posição), seu nome e um recado que seus amigos veem.\n• Senha: em Ajustes você pode colocar um PIN. Quem pegar o seu PDA precisa do PIN para ver qualquer coisa; você abre direto.\n• Usuário e Senha precisam ser liberados para aparecer."
