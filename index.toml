@@ -56,8 +56,8 @@ hash = "d41f0f23e8a0444161c4ca2005f889d2d9d94ae134dbb6671966300baf9946b2"
 metafile = true
 
 [[files]]
-file = "mods/pdamod-1.20.1-1.5.0.jar"
-hash = "6185e0575fd341c7ae859aa44aebae03e20bb96848a3e646e790a5b1aabfea76"
+file = "mods/pdamod-1.20.1-1.5.1.jar"
+hash = "8d430c95df146442a96cf15d60c83297aff992e5c6db8a0add03fc0b4610f3b6"
 
 [[files]]
 file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"

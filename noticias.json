@@ -1,5 +1,9 @@
 [
   {
+    "titulo": "App Segurança renovado",
+    "data": "29/11/2026",
+    "texto": "• O app Segurança agora abre com três ícones: Alarmes, Avisos e Câmeras.\n• Alarmes: todo alarme ou laser seu que disparar entra sozinho na lista. Dá para ver se está quieto ou disparado, quando disparou pela última vez, renomear (ex.: \"Porta da base\"), apagar e rastrear.\n• Os avisos novos já usam o nome que você deu.\n• As telas do PDA se ajustam melhor ao modelo novo: os botões não somem mais para fora da tela."
+  },  {
     "titulo": "Transmissões e avisos novos no PDA",
     "data": "29/11/2026",
     "texto": "• Novo app Transmissões: os avisos oficiais da staff ficam num lugar só, separados do Chat.\n• O app Segurança agora tem duas abas: Avisos (alarmes e lasers, com Rastrear) e Câmeras.\n• Quando chega coisa nova, aparece um cartão no canto da tela e um texto colorido, com um som diferente para cada tipo (chat, transmissão, alarme, pedidos).\n• Em Ajustes > Avisos você escolhe: cartão + texto, só cartão, só texto ou nenhum.\n• Os avisos só chegam com o seu PDA no inventário.\n• A luz amarela do PDA agora também acende para transmissões novas."
