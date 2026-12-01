@@ -1,65 +1,85 @@
 [
   {
+    "titulo": "Drone de espionagem",
+    "data": "01/12/2026",
+    "texto": "• Novo item Drone: fica no slot Costas e aparece nas costas do personagem (o modpack agora inclui o Curios).\n• Novo app Drone no PDA: lance o drone e veja tudo pela câmera dele. WASD move, Espaço sobe, Shift desce e Ctrl acelera.\n• Clique esquerdo tira foto (vai para a galeria) e clique direito volta para o seu corpo. Cuidado: seu corpo fica parado enquanto você pilota.\n• O drone tem bateria e pode ser derrubado. Use Recolher para ele voltar sozinho às suas costas e recarregar."
+  },
+  {
     "titulo": "Banco do PDA e Caixa eletrônico",
     "data": "30/11/2026",
     "texto": "• Novo app Banco no PDA, com dinheiro em reais: saldo, Pix para amigos (com recado), Cobrar e Extrato.\n• Cofrinho: guarde uma parte do saldo e ele rende todo dia (dia da vida real).\n• Imprima o comprovante de qualquer movimentação numa Impressora perto.\n• Novo bloco Caixa eletrônico: encaixe o seu PDA, digite o PIN e deposite ou saque notas de real. O dinheiro do saque vai direto para o seu inventário.\n• Câmera do PDA: aperte F5 para tirar selfie."
-  },  {
+  },
+  {
     "titulo": "Fotos melhores",
     "data": "30/11/2026",
     "texto": "• A foto impressa agora mostra a imagem de verdade no inventário, na mão, no chão e nas molduras do jogo.\n• Impressora: clique com uma foto impressa na mão para fazer uma cópia (gasta 1 papel).\n• Chat: ao anexar, os arquivos ficam separados em Imagens, Vídeos, Áudios e Documentos, com miniatura das fotos. A foto anexada aparece antes de enviar."
-  },  {
+  },
+  {
     "titulo": "Launcher 1.0.11",
     "data": "30/11/2026",
     "texto": "• O fundo do launcher agora tem hélices de DNA no lugar das pegadas."
-  },  {
+  },
+  {
     "titulo": "Novo bloco: Aprimorador",
     "data": "30/11/2026",
     "texto": "• Novo bloco Aprimorador: coloque o seu PDA em cima e um Módulo de desbloqueio na frente, como um disquete.\n• Clique com a mão vazia para instalar a função do módulo no seu PDA (só o dono do PDA consegue).\n• O módulo não é gasto. Fique de olho: módulos podem aparecer pelo mundo...\n• Agachado com a mão vazia: clique em cima para tirar o PDA, na frente para tirar o módulo."
-  },  {
+  },
+  {
     "titulo": "Senha liberada para todos",
     "data": "30/11/2026",
     "texto": "• A Senha (PIN) do PDA agora já vem em Ajustes para todo mundo, sem precisar liberar."
-  },  {
+  },
+  {
     "titulo": "PDA de cara nova",
     "data": "30/11/2026",
     "texto": "• O PDA agora usa as cores oficiais do servidor (azul e verde). Em Ajustes você ainda pode escolher outra cor de destaque.\n• Novo app Usuário: sua foto (o seu personagem, inclusive com modelo do CPM, ou uma foto da galeria, com zoom e posição), seu nome e um recado que seus amigos veem.\n• Senha: em Ajustes você pode colocar um PIN. Quem pegar o seu PDA precisa do PIN para ver qualquer coisa; você abre direto.\n• Usuário e Senha precisam ser liberados para aparecer."
-  },  {
+  },
+  {
     "titulo": "Novo app: Bússola",
     "data": "30/11/2026",
     "texto": "• O PDA ganhou a Bússola: escolha um bioma e ela acha o mais perto de você.\n• Mostra a distância, as coordenadas e uma seta apontando para lá. Dá para Rastrear e Salvar nos Locais.\n• Achou e quer outro? Toque em Procurar outro: ela não repete os que já achou.\n• Biomas de mods mostram de qual mod são, e na busca dá para filtrar com @nomedomod.\n• A Bússola precisa ser liberada para aparecer no seu PDA."
-  },  {
+  },
+  {
     "titulo": "Launcher 1.0.10 com visual novo",
     "data": "30/11/2026",
     "texto": "• O launcher ganhou cara nova: logo, ícone e fundo com o coelho do PDA, nas cores oficiais do servidor.\n• O quadradinho da conta agora mostra o rosto da sua skin.\n• O launcher se atualiza sozinho na próxima vez que você abrir."
-  },  {
+  },
+  {
     "titulo": "Ícone do PDA corrigido",
     "data": "30/11/2026",
     "texto": "• O logo do PDA não fica mais escuro na hotbar, no inventário e nas molduras."
-  },  {
+  },
+  {
     "titulo": "Logos novos no PDA",
     "data": "30/11/2026",
     "texto": "• O PDA ganhou os logos oficiais!\n• Na banda do lado da tela, o coelho do PDA aparece dentro do anel verde.\n• Quando alguém abre o PDA, quem está na frente vê o coelho com o círculo de folhas atrás da tela."
-  },  {
+  },
+  {
     "titulo": "App Segurança renovado",
     "data": "29/11/2026",
     "texto": "• O app Segurança agora abre com três ícones: Alarmes, Avisos e Câmeras.\n• Alarmes: todo alarme ou laser seu que disparar entra sozinho na lista. Dá para ver se está quieto ou disparado, quando disparou pela última vez, renomear (ex.: \"Porta da base\"), apagar e rastrear.\n• Os avisos novos já usam o nome que você deu.\n• As telas do PDA se ajustam melhor ao modelo novo: os botões não somem mais para fora da tela."
-  },  {
+  },
+  {
     "titulo": "Transmissões e avisos novos no PDA",
     "data": "29/11/2026",
     "texto": "• Novo app Transmissões: os avisos oficiais da staff ficam num lugar só, separados do Chat.\n• O app Segurança agora tem duas abas: Avisos (alarmes e lasers, com Rastrear) e Câmeras.\n• Quando chega coisa nova, aparece um cartão no canto da tela e um texto colorido, com um som diferente para cada tipo (chat, transmissão, alarme, pedidos).\n• Em Ajustes > Avisos você escolhe: cartão + texto, só cartão, só texto ou nenhum.\n• Os avisos só chegam com o seu PDA no inventário.\n• A luz amarela do PDA agora também acende para transmissões novas."
-  },  {
+  },
+  {
     "titulo": "PDA novo com luzes de aviso",
     "data": "29/11/2026",
     "texto": "• O PDA ganhou um modelo novo!\n• Três luzes no PDA avisam mesmo com ele fechado: verde = mensagem nova, vermelha piscando = alarme ou laser disparado, amarela = pedido de amizade ou compartilhamento esperando.\n• Quem está perto também vê as luzes do seu PDA.\n• A tela aberta agora aparece certinha para quem olha de fora, com o verso decorado."
-  },  {
+  },
+  {
     "titulo": "Jogo mais leve",
     "data": "29/11/2026",
     "texto": "• Novos mods de desempenho: ModernFix, FerriteCore, Canary e Embeddium.\n• O jogo abre mais rápido, usa menos memória e roda com mais FPS.\n• O servidor também ficou mais leve. Nada muda na forma de jogar."
-  },  {
+  },
+  {
     "titulo": "Novo mod: SecurityCraft + app Segurança no PDA",
     "data": "29/11/2026",
     "texto": "• Novo mod: SecurityCraft (câmeras, alarmes, lasers, portas com senha e muito mais).\n• Novo app no PDA: Segurança. Olhe para uma câmera sua e toque em Registrar; depois é só Assistir de onde estiver (mesma dimensão).\n• Alarmes e lasers seus que dispararem mandam um aviso para o PDA, com o botão Rastrear para ir até o local.\n• As transmissões com local agora têm o botão Rastrear.\n• A barra de rastreio não fica mais escondida atrás da caixa do Jade.\n• O app Segurança precisa ser liberado para funcionar."
-  },  {
+  },
+  {
     "titulo": "Nomes de personagem na lista",
     "data": "29/11/2026",
     "texto": "• Corrigido: a lista de quem está jogando (no launcher e no Multiplayer) agora mostra o nome do personagem do FakeName."
