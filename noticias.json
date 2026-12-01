@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Drone: zoom e visão noturna",
+    "data": "01/12/2026",
+    "texto": "• Pilotando o drone: use a rodinha do mouse para dar zoom e aperte N para ligar a visão noturna.\n• Agora dá para ouvir o zumbido das hélices quando um drone está por perto.\n• Se o drone cair, o lugar fica salvo nos Locais do PDA como \"Drone caído\" para você ir buscar.\n• O drone passa por espaços de meio bloco e a fumaça das hélices não atrapalha mais a câmera."
+  },
+  {
     "titulo": "Drone de espionagem",
     "data": "01/12/2026",
     "texto": "• Novo item Drone: fica no slot Costas e aparece nas costas do personagem (o modpack agora inclui o Curios).\n• Novo app Drone no PDA: lance o drone e veja tudo pela câmera dele. WASD move, Espaço sobe, Shift desce e Ctrl acelera.\n• Clique esquerdo tira foto (vai para a galeria) e clique direito volta para o seu corpo. Cuidado: seu corpo fica parado enquanto você pilota.\n• O drone tem bateria e pode ser derrubado. Use Recolher para ele voltar sozinho às suas costas e recarregar."
