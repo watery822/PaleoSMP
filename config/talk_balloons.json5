@@ -1,0 +1,5 @@
+{
+  // PaleoSMP: mensagens dos jogadores aparecem so no balao (nao no chat)
+  "onlyDisplayBalloons": true,
+  "syncedConfigs": ["balloon_style", "text_color", "balloon_tint", "balloon_padding", "only_display_balloons"]
+}

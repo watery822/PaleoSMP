@@ -1,0 +1,12 @@
+name = "KotlinLangForge-kff-compat-2.20.1-k2.5.0-2.0+forge"
+filename = "KotlinLangForge-kff-compat-2.20.1-k2.5.0-2.0+forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1vrSzlao/versions/VIfpI4Pw/KotlinLangForge-kff-compat-2.20.1-k2.5.0-2.0%2Bforge.jar"
+hash-format = "sha1"
+hash = "9bb1b6925a91e9c017893369e5bf7ed18206c6eb"
+
+[update.modrinth]
+mod-id = "1vrSzlao"
+version = "VIfpI4Pw"
