@@ -15,14 +15,17 @@ hash = "c6ecbd26630c09a9162716d3854dce328578a1f55937e0ee97c17cb12adbdfcb"
 metafile = true
 
 [[files]]
-file = "mods/KotlinLangForge-kff-compat-2.20.1-k2.5.0-2.0+forge.pw.toml"
-hash = "d3ee0cc3e54a2332a0828e4a4de4d9251fd5bccfbedc7e6e189a14f0933b7bd4"
-metafile = true
+file = "mods/KotlinLangForge-2.20.1-k2.5.0-2.0+forge.jar"
+hash = "4024bcc33d862c28f2933be29e83bf014e3a89774bdcf44521dcbce3e6d478ff"
 
 [[files]]
 file = "mods/ModernNetworking-forge-2.0.1+1.19.2.pw.toml"
 hash = "da5a790a884617107ecbb066bc371c5ddbe495d46987736ba517dd23d042c2af"
 metafile = true
+
+[[files]]
+file = "mods/Reflect-1.5.0.jar"
+hash = "284b2e3ba369007bdd94e7f581cb2f9822f50b0160b2774777a9655b82061785"
 
 [[files]]
 file = "mods/TalkBalloons-forge-1.6.6+1.20.1.pw.toml"
