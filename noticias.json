@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Visual novo, scouter e incubadoras",
+    "data": "09/12/2026",
+    "texto": "• Visual novo em todas as telas: PDA, caixa eletrônico, terminal, drone, scanner e câmera.\n• A letra do PDA ficou maior e os textos não passam mais da borda.\n• Novo Scouter (visor de campo, slot próprio): mostra o ser vivo na mira, a ameaça, a vida, o estado e o batimento, com radar de sinais de vida. V liga e desliga, B tira foto. Com um alvo na lente, o botão do meio do mouse deixa o alvo fixo.\n• Nova bateria de cinto: alimenta o scouter e a recarga do drone nas costas. Recarregue com uma célula de energia (agachado + clique direito).\n• Incubadoras e materiais de chocar ovos. Os materiais podem ser colocados no chão e empilhados no mesmo bloco.\n• Correções: o drone voltou a reconhecer os seres que você já escaneou e o logo do PDA não aparece mais espelhado."
+  },
+  {
     "titulo": "Ranking do scanner",
     "data": "06/12/2026",
     "texto": "• Toda vez que alguém registra uma espécie nova no scanner, o mundo inteiro fica sabendo.\n• Quem registrar uma espécie antes de todo mundo ganha o destaque de primeiro registro do mundo.\n• Novo Ranking no app Scanner: veja quem mais registrou espécies e a sua posição."
