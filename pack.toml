@@ -1,12 +1,12 @@
 name = "PaleoSMP"
 author = "Watery, Frutti Family"
-version = "2026.12.10-1948"
+version = "2026.12.10-1952"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "61eba2f64914b88bbdc107e1f229d13c4d82788c42c6236b236b1678798865d5"
+hash = "9fe13d8c5e5dbc3bc5a77491b7f529ca4726182f3ad68f68d21626ab43a1b8ba"
 
 [versions]
 minecraft = "1.20.1"

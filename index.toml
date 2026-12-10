@@ -133,3 +133,8 @@ metafile = true
 [[files]]
 file = "mods/studious-keybinds-forge-1.20.1-1.0.10.jar"
 hash = "35bc63eb2a9e3f6946ff2e7459f15bfd056bde112719c427930f2b81b0231c4a"
+
+[[files]]
+file = "mods/voicechat-forge-1.20.1-2.6.27.pw.toml"
+hash = "213c0f99d11cd6a47c4008841ebc35e949d06c2b71e2efb81b1e16930e5e0bf5"
+metafile = true

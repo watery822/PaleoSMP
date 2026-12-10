@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Chat de voz",
+    "data": "10/12/2026",
+    "texto": "• Novo mod: Simple Voice Chat. Aperte V para abrir o menu da voz e escolher microfone e volume.\n• Por padrão, fale segurando a tecla Caps Lock (dá para trocar no menu).\n• Você ouve quem está perto, mais baixo conforme a distância."
+  },
+  {
     "titulo": "Chat de perto",
     "data": "10/12/2026",
     "texto": "• Agora a fala no balão só chega a quem está perto (até 32 blocos, na mesma dimensão). Quem está longe não recebe.\n• As falas não vão mais para o chat de uns e para o balão de outros: tudo funciona do mesmo jeito para todo mundo.\n• /me e /say voltam a aparecer no chat."
