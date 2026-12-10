@@ -24,6 +24,11 @@ hash = "da5a790a884617107ecbb066bc371c5ddbe495d46987736ba517dd23d042c2af"
 metafile = true
 
 [[files]]
+file = "mods/Pehkui-3.8.2+1.20.1-forge.pw.toml"
+hash = "9c49a54538b08a39f802a82355b39bfd8d9f34ea676dcd22da8befbce8ae8b25"
+metafile = true
+
+[[files]]
 file = "mods/Reflect-1.5.0.jar"
 hash = "284b2e3ba369007bdd94e7f581cb2f9822f50b0160b2774777a9655b82061785"
 
@@ -104,7 +109,7 @@ metafile = true
 
 [[files]]
 file = "mods/pdamod-1.20.1-1.15.1.jar"
-hash = "8603c0e64e95d958fb6f23dfb5590df257172a2774017c35b7564691ffd48ac6"
+hash = "31298b23e3c2f1ec053682ce558b831ec53d75ec1bb5e30f1b89b505bab0260e"
 
 [[files]]
 file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
@@ -124,3 +129,7 @@ metafile = true
 file = "mods/spark-1.10.53-forge.pw.toml"
 hash = "1d47d60fa43b2b9d1e374d82494a8f05e6e8b5836ad4edb7d3cf3f748604cb04"
 metafile = true
+
+[[files]]
+file = "mods/studious-keybinds-forge-1.20.1-1.0.10.jar"
+hash = "35bc63eb2a9e3f6946ff2e7459f15bfd056bde112719c427930f2b81b0231c4a"
