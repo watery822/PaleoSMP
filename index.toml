@@ -33,6 +33,16 @@ hash = "0fe55d05cea0fe2dfc506ee9c803cd9f59c844f424129e456ecc47b547b30b76"
 metafile = true
 
 [[files]]
+file = "mods/TerraBlender-forge-1.20.1-3.0.1.11.pw.toml"
+hash = "169c1d4185edc3cac90a6671e08c681d783f5bde076b2ccb2ea5a79d500eb525"
+metafile = true
+
+[[files]]
+file = "mods/architectury-9.2.14-forge.pw.toml"
+hash = "af032c8258d643a2c084d333893bd0e71070becec7602f890fed7560e71887a5"
+metafile = true
+
+[[files]]
 file = "mods/canary-mc1.20.1-0.3.3.pw.toml"
 hash = "93416909f4ac54e27a4d73be063a51b5d0f956d4f14d363ec4430ea2ccb9d33e"
 metafile = true
@@ -63,6 +73,11 @@ hash = "5d1f4c17f9719ea35485607f05e31724f3906d3dafaecd26c353a6d7cb821b38"
 metafile = true
 
 [[files]]
+file = "mods/fossil-forge-1.20.1-9.3.4.0.pw.toml"
+hash = "0419d0c258cbbcb4d3fa9ee3b22321438158e475012e00a7f5770568fce2b2e1"
+metafile = true
+
+[[files]]
 file = "mods/geckolib-forge-1.20.1-4.8.5.pw.toml"
 hash = "12debac26e7f6d58e1d71dbc5abf489e3f4d4d16e9a6ea061c17487b7ffc0f00"
 metafile = true
@@ -80,6 +95,11 @@ metafile = true
 [[files]]
 file = "mods/modernfix-forge-5.28.9+mc1.20.1.pw.toml"
 hash = "d41f0f23e8a0444161c4ca2005f889d2d9d94ae134dbb6671966300baf9946b2"
+metafile = true
+
+[[files]]
+file = "mods/morehitboxes-forge-1.20.1-1.9.2.pw.toml"
+hash = "bc7217bb61407d3a5d0f3a5e8a026342261c0677dd47a318267310bee5410b16"
 metafile = true
 
 [[files]]

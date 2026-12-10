@@ -1,0 +1,12 @@
+name = "morehitboxes-forge-1.20.1-1.9.2"
+filename = "morehitboxes-forge-1.20.1-1.9.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BOVAW87Z/versions/dPJQUPu9/morehitboxes-forge-1.20.1-1.9.2.jar"
+hash-format = "sha1"
+hash = "4faa402e86c444cf205deac816a501f06a9ecefb"
+
+[update.modrinth]
+mod-id = "BOVAW87Z"
+version = "dPJQUPu9"
