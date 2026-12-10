@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Chat de perto",
+    "data": "10/12/2026",
+    "texto": "• Agora a fala no balão só chega a quem está perto (até 32 blocos, na mesma dimensão). Quem está longe não recebe.\n• As falas não vão mais para o chat de uns e para o balão de outros: tudo funciona do mesmo jeito para todo mundo.\n• /me e /say voltam a aparecer no chat."
+  },
+  {
     "titulo": "Atalhos de teclado e ajustes no PDA",
     "data": "10/12/2026",
     "texto": "• Novo mod: Studious Keybinds. Em Opções → Controles → Teclado aparece um teclado para ver e trocar os atalhos (vermelho = atalho repetido).\n• Novo mod: Pehkui (mudar o tamanho de criaturas e jogadores).\n• PDA: nomes compridos dos apps, como Transmissões, não aparecem mais cortados na tela inicial."

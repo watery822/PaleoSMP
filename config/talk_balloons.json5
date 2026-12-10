@@ -1,5 +1,5 @@
 {
-  // PaleoSMP: mensagens dos jogadores aparecem so no balao (nao no chat)
-  "onlyDisplayBalloons": true,
+  // PaleoSMP: quem fala no balao e decidido no servidor (pdamod, /pda balao); o cliente mostra tudo que chega
+  "onlyDisplayBalloons": false,
   "syncedConfigs": ["balloon_style", "text_color", "balloon_tint", "balloon_padding", "only_display_balloons"]
 }

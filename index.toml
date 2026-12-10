@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/talk_balloons.json5"
-hash = "7549a2be9fc9682a92ae473d7cd0963d7420f299c24eed95525ec3fb1455985a"
+hash = "41c4d7d606d712cd08976e73c1f967fde1971114df0b97224fcbd7482c2af3a0"
 
 [[files]]
 file = "mods/CustomPlayerModels-1.20-0.6.27a.pw.toml"
@@ -108,8 +108,8 @@ hash = "bc7217bb61407d3a5d0f3a5e8a026342261c0677dd47a318267310bee5410b16"
 metafile = true
 
 [[files]]
-file = "mods/pdamod-1.20.1-1.15.2.jar"
-hash = "2df845c9cd785651882059b0303921ec18fab8955fc22951ff1a18f688314aef"
+file = "mods/pdamod-1.20.1-1.15.3.jar"
+hash = "cedae2ec6e0400936944c246b9219c136b60e1be44e4c803da7281cac10762bf"
 
 [[files]]
 file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
