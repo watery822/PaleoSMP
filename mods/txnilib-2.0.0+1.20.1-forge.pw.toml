@@ -1,0 +1,12 @@
+name = "txnilib-2.0.0+1.20.1-forge"
+filename = "txnilib-2.0.0+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vBbPDuOs/versions/aQnYKAPX/txnilib-2.0.0%2B1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "b644732cd372c8791f65b9b372fd90ea61965080"
+
+[update.modrinth]
+mod-id = "vBbPDuOs"
+version = "aQnYKAPX"

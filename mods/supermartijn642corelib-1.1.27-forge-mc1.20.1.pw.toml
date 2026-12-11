@@ -1,0 +1,12 @@
+name = "supermartijn642corelib-1.1.27-forge-mc1.20.1"
+filename = "supermartijn642corelib-1.1.27-forge-mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rOUBggPv/versions/RMsR3iD9/supermartijn642corelib-1.1.27-forge-mc1.20.1.jar"
+hash-format = "sha1"
+hash = "e2218c2f3381f395149f40a72aa8598a3c6f70e6"
+
+[update.modrinth]
+mod-id = "rOUBggPv"
+version = "RMsR3iD9"

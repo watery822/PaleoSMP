@@ -1,0 +1,12 @@
+name = "VanillaBackport-forge-1.20.1-1.2.2"
+filename = "VanillaBackport-forge-1.20.1-1.2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6xwxDTgf/versions/oWVWW4Xg/VanillaBackport-forge-1.20.1-1.2.2.jar"
+hash-format = "sha1"
+hash = "122ce6162aa86d15234a20543537fb3e140096b4"
+
+[update.modrinth]
+mod-id = "6xwxDTgf"
+version = "oWVWW4Xg"

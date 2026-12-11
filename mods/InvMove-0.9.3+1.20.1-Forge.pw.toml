@@ -1,0 +1,12 @@
+name = "InvMove-0.9.3+1.20.1-Forge"
+filename = "InvMove-0.9.3+1.20.1-Forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/REfW2AEX/versions/RLzFQg0l/InvMove-0.9.3%2B1.20.1-Forge.jar"
+hash-format = "sha1"
+hash = "5ce261a448fb8417a40429bae9dc634d0cd0b1d5"
+
+[update.modrinth]
+mod-id = "REfW2AEX"
+version = "RLzFQg0l"

@@ -1,0 +1,12 @@
+name = "more_curios_slots-1.5-1201-forge"
+filename = "more_curios_slots-1.5-1201-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v4mOUzHT/versions/jwHLdMKE/more_curios_slots-1.5-1201-forge.jar"
+hash-format = "sha1"
+hash = "0f6dc753b388f643be5e7c8888e1f04802a31463"
+
+[update.modrinth]
+mod-id = "v4mOUzHT"
+version = "jwHLdMKE"
