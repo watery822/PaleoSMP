@@ -1,0 +1,12 @@
+name = "immersive_melodies-0.8.6+1.20.1-forge"
+filename = "immersive_melodies-0.8.6+1.20.1-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TaSmHw8V/versions/lnW6kpez/immersive_melodies-0.8.6%2B1.20.1-forge.jar"
+hash-format = "sha1"
+hash = "ca2caeafd9c6d13e96b4902d6cd436dd1d414891"
+
+[update.modrinth]
+mod-id = "TaSmHw8V"
+version = "lnW6kpez"

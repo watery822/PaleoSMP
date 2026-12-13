@@ -1,0 +1,12 @@
+name = "easy_npc_config_ui-forge-1.20.1-7.22.2"
+filename = "easy_npc_config_ui-forge-1.20.1-7.22.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uTGjf7vA/versions/7bJBNdF0/easy_npc_config_ui-forge-1.20.1-7.22.2.jar"
+hash-format = "sha1"
+hash = "cdc01f2000a99cb4b5cfb497674b0cba0d01bc80"
+
+[update.modrinth]
+mod-id = "uTGjf7vA"
+version = "7bJBNdF0"

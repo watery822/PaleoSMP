@@ -68,6 +68,11 @@ hash = "c6ecbd26630c09a9162716d3854dce328578a1f55937e0ee97c17cb12adbdfcb"
 metafile = true
 
 [[files]]
+file = "mods/JustEnoughResources-1.20.1-1.4.0.247.pw.toml"
+hash = "397f6f9f97a9ca69853eb1283c7db28f0c5367c1b482abc224992f63d874b013"
+metafile = true
+
+[[files]]
 file = "mods/KotlinLangForge-2.20.1-k2.5.0-2.0+forge.jar"
 hash = "4024bcc33d862c28f2933be29e83bf014e3a89774bdcf44521dcbce3e6d478ff"
 
@@ -89,6 +94,11 @@ metafile = true
 [[files]]
 file = "mods/OctoLib-FORGE-0.5.0.2+1.20.1.pw.toml"
 hash = "d8fc88b4c52d1f66a9d72855bd22c11fcff6c06f369d3383bcc1d6982ca3f797"
+metafile = true
+
+[[files]]
+file = "mods/OptiLeaves-forge-1.20.1-2.0.1.pw.toml"
+hash = "fa13b73fbf320c0f6d691da6ad966be4262fe62c3a111d9ec0bb7b82bdd23755"
 metafile = true
 
 [[files]]
@@ -205,6 +215,11 @@ hash = "3c8e1eed4ad49273e64b5308a8972b38bef7ecea6a9ec750e75532bf9461b727"
 metafile = true
 
 [[files]]
+file = "mods/collective-1.20.1-8.92.pw.toml"
+hash = "4570730902d9bfbbb3b49dfc22b19130adaf7c49c873c7ccf16ce721a9404e70"
+metafile = true
+
+[[files]]
 file = "mods/connectedglass-1.1.14-forge-mc1.20.1.pw.toml"
 hash = "5bd87f8c286d2a18f5f182e043f15919b0a0a1c262a10b73edf7a8a16ba01625"
 metafile = true
@@ -224,6 +239,21 @@ hash = "c0773350aae64b11ec2e6d15b33c9fa2ae08abe761d1081924c4f0b025f4a113"
 metafile = true
 
 [[files]]
+file = "mods/easy_npc-forge-1.20.1-7.22.2.pw.toml"
+hash = "85b42d7ce4f887c4f3c6fbb0ff3c4401ae4a2fb0741600a6932d8d6b8c9d3d14"
+metafile = true
+
+[[files]]
+file = "mods/easy_npc_bundle-forge-1.20.1-7.22.2.pw.toml"
+hash = "31220e2b8016c418ba7207f6f070066dcb997f4c5c458164ed2061581be1a6c5"
+metafile = true
+
+[[files]]
+file = "mods/easy_npc_config_ui-forge-1.20.1-7.22.2.pw.toml"
+hash = "5d68e4764742ad4a4f386c38126025e06b8f05c41ae704ebca736bd2f12788ba"
+metafile = true
+
+[[files]]
 file = "mods/effortlessbuilding-1.20.1-3.11.pw.toml"
 hash = "3839de0f89facf761124c8a3fa1667f4763cb1a43a629f52fedbda1f4d264b6c"
 metafile = true
@@ -236,6 +266,11 @@ metafile = true
 [[files]]
 file = "mods/embeddium-0.3.31+mc1.20.1.pw.toml"
 hash = "3a95b0621242962e6b01ec5c1684a56d1f0091480318da869815dafd901156af"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft-for-MC1.20.1-2.2.7-b.build.50-forge.pw.toml"
+hash = "513a06fb73b230ff78c6983c459d552d72ff9e8e18eec1cce9de26cbe3d36020"
 metafile = true
 
 [[files]]
@@ -296,8 +331,18 @@ hash = "0bf000cc5d4a2533f6ea828f15cf1796abe29d993a7504b4e98537f95360619b"
 metafile = true
 
 [[files]]
+file = "mods/immersive_melodies-0.8.6+1.20.1-forge.pw.toml"
+hash = "8ecf812a6c56675260e8675d2e2980c8e116ad56560f1eca58ee7f1f1509b326"
+metafile = true
+
+[[files]]
 file = "mods/immersivelanterns-2.0.0+1.20.1-forge.pw.toml"
 hash = "83366eab5086dd04bf755eaa2aee09acbf1d7e6b079d8a465cc1b825ea529a91"
+metafile = true
+
+[[files]]
+file = "mods/improvedsignediting-1.20.1-1.7.pw.toml"
+hash = "19b9151353f3352d94281e36f44065a1eca0af628be8676cd2d4a7cbe34cac2c"
 metafile = true
 
 [[files]]
@@ -318,6 +363,16 @@ metafile = true
 [[files]]
 file = "mods/journeymap-1.20.1-6.0.8-forge.pw.toml"
 hash = "3639e6b89a17e669b545051bc282873382a57e3d0773db238fdf7e8941daf24f"
+metafile = true
+
+[[files]]
+file = "mods/legacyfreecam-forge-2.0.0+mc1.20.1.pw.toml"
+hash = "a9b2e4c3b64bded171035d05e61c3afc20d4367655f31556b6e8be56af6077eb"
+metafile = true
+
+[[files]]
+file = "mods/lmft-1.0.4+1.20.1-forge.pw.toml"
+hash = "9a22d54f463802be5540cfe05b8cb208009b5b55828a800e79bb00516bfca6d0"
 metafile = true
 
 [[files]]
@@ -376,8 +431,8 @@ hash = "bc7217bb61407d3a5d0f3a5e8a026342261c0677dd47a318267310bee5410b16"
 metafile = true
 
 [[files]]
-file = "mods/pdamod-1.20.1-1.15.4.jar"
-hash = "8d2d9d042899a14e373115533733050a5b29babfa299bcc6f84857b025705464"
+file = "mods/pdamod-1.20.1-1.16.0.jar"
+hash = "5d42e07582e717d0356a83d29958079f594fac712ffbc3063ff3127acc126c89"
 
 [[files]]
 file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
@@ -463,6 +518,11 @@ hash = "194fbd101be16ddc02ffbdfb1ee749d15b3f8779e5008b0fff2ae25cddda37f8"
 metafile = true
 
 [[files]]
+file = "mods/treeharvester-1.20.1-11.1.pw.toml"
+hash = "9b57f5d461f40b6a332fa5fe2459f7867474b5d00bd255bd588a9916ce03ce91"
+metafile = true
+
+[[files]]
 file = "mods/txnilib-2.0.0+1.20.1-forge.pw.toml"
 hash = "550ee11c0ef3f43afa1d4a64d358bd57cc3c353b4026e1eb80f160dde61a369a"
 metafile = true
@@ -480,4 +540,9 @@ metafile = true
 [[files]]
 file = "mods/waystones-forge-1.20.1-14.1.21.pw.toml"
 hash = "6d271d4df752c9bae9e2b22319d01e8178fd0018bf6e22d95bd9886b42db28d6"
+metafile = true
+
+[[files]]
+file = "mods/xercapaint-1.20.1-2.0.0.pw.toml"
+hash = "10ce9bfc089efe2708f647d61a092d34dc65219b630f4db55168631182240ac2"
 metafile = true

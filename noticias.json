@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "PDA 1.16.0: Feed, incubadoras e mods novos",
+    "data": "13/12/2026",
+    "texto": "• Novo app Feed no PDA: poste fotos da galeria (ou do PC) com texto, curta com dois cliques na foto e comente. Todo mundo vê.\n• Incubadora da Elahaira com visual novo e materiais redesenhados (gel, amostra genética, catalisador, célula de energia e fóssil).\n• Células de energia agora têm carga e três tamanhos. Recarregar só gasta o que falta, e dá para colocar qualquer célula no chão.\n• Bateria de cinto com modelo novo: clique com o botão direito numa célula no chão para recarregar.\n• Visor de campo com modelo novo e lente transparente. Use /visor altura e /visor frente para ajustar no seu personagem. Ele também mostra informações dos blocos do mod.\n• PDA com cores novas.\n• Carry On não pega mais os blocos do PDA.\n• Mods novos: Tree Harvester, Emotecraft, Improved Sign Editing, Freecam, Just Enough Resources, OptiLeaves, Joy of Painting, Immersive Melodies e Easy NPC.\n• Melhor desempenho nos modelos novos."
+  },
+  {
     "titulo": "Lampião no lugar certo",
     "data": "10/12/2026",
     "texto": "• O lampião pendurado no cinto (Immersive Lanterns) não aparece mais no meio do rosto de quem usa modelo personalizado (CPM)."

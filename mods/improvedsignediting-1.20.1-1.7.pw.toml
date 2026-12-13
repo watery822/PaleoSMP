@@ -1,0 +1,12 @@
+name = "improvedsignediting-1.20.1-1.7"
+filename = "improvedsignediting-1.20.1-1.7.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/EWQifKYI/versions/bfXj7jAJ/improvedsignediting-1.20.1-1.7.jar"
+hash-format = "sha1"
+hash = "55cee8b84d2a19065e5e2e2038426384dab1bc9c"
+
+[update.modrinth]
+mod-id = "EWQifKYI"
+version = "bfXj7jAJ"

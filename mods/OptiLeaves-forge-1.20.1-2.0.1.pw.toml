@@ -1,0 +1,12 @@
+name = "OptiLeaves-forge-1.20.1-2.0.1"
+filename = "OptiLeaves-forge-1.20.1-2.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ChDudAun/versions/77HYVzRJ/OptiLeaves-forge-1.20.1-2.0.1.jar"
+hash-format = "sha1"
+hash = "be328ed88450408a926ad03cb80575f79b23b8e2"
+
+[update.modrinth]
+mod-id = "ChDudAun"
+version = "77HYVzRJ"

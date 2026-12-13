@@ -1,0 +1,12 @@
+name = "easy_npc_bundle-forge-1.20.1-7.22.2"
+filename = "easy_npc_bundle-forge-1.20.1-7.22.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CgGEe1h3/versions/C8ot6jfT/easy_npc_bundle-forge-1.20.1-7.22.2.jar"
+hash-format = "sha1"
+hash = "bac3f1c1b283ee5bd9d32839df224753f4242ef2"
+
+[update.modrinth]
+mod-id = "CgGEe1h3"
+version = "C8ot6jfT"

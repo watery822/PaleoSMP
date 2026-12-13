@@ -1,0 +1,12 @@
+name = "collective-1.20.1-8.92"
+filename = "collective-1.20.1-8.92.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/MmUQYGYQ/collective-1.20.1-8.92.jar"
+hash-format = "sha1"
+hash = "3207ff285cc64ead1bf92da85cc88e4b2e48495b"
+
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "MmUQYGYQ"

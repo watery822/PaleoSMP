@@ -1,0 +1,12 @@
+name = "easy_npc-forge-1.20.1-7.22.2"
+filename = "easy_npc-forge-1.20.1-7.22.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Epm6R3P2/versions/rJ6HFKom/easy_npc-forge-1.20.1-7.22.2.jar"
+hash-format = "sha1"
+hash = "97be60a6d4cc3a4ebc290fa0594aeb5af91772ce"
+
+[update.modrinth]
+mod-id = "Epm6R3P2"
+version = "rJ6HFKom"
