@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "PDA 1.16.2: terminal novo",
+    "data": "13/12/2026",
+    "texto": "• Terminal com modelo novo. A tela agora liga com animação quando você conecta o pen drive e apaga quando tira.\n• O terminal tem dois encaixes: o PDA fica em pé na fenda de cima e o pen drive na frente. Com os dois juntos, o dono do PDA pode copiar arquivos para o pen drive pelo botão Copiar.\n• Caixa de seleção do terminal mais limpa.\n• Visor de campo mostra blocos do mod só até 5 blocos de distância.\n• Os comandos do mod agora começam com /pda. O ajuste do visor virou /pda visor altura e /pda visor frente."
+  },
+  {
     "titulo": "PDA 1.16.1",
     "data": "13/12/2026",
     "texto": "• Ajuste interno para a staff moderar o Feed. Atualize pelo launcher para entrar no servidor."
