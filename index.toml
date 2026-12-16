@@ -366,11 +366,6 @@ hash = "3639e6b89a17e669b545051bc282873382a57e3d0773db238fdf7e8941daf24f"
 metafile = true
 
 [[files]]
-file = "mods/legacyfreecam-forge-2.0.0+mc1.20.1.pw.toml"
-hash = "a9b2e4c3b64bded171035d05e61c3afc20d4367655f31556b6e8be56af6077eb"
-metafile = true
-
-[[files]]
 file = "mods/lmft-1.0.4+1.20.1-forge.pw.toml"
 hash = "9a22d54f463802be5540cfe05b8cb208009b5b55828a800e79bb00516bfca6d0"
 metafile = true
