@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Launcher novo (2.0)",
+    "data": "16/12/2026",
+    "texto": "• O launcher foi refeito: o instalador caiu de 117 MB para 3 MB e ele usa bem menos memória.\n• Ele se atualiza sozinho: aceite a instalação quando aparecer. Seus mods, mundos e ajustes continuam iguais.\n• Na primeira vez, entre de novo com a conta Microsoft e espere um ou dois minutos enquanto o Forge é instalado."
+  },
+  {
     "titulo": "Correção: jogo fechando ao abrir",
     "data": "16/12/2026",
     "texto": "• Removido o mod Legacy Freecam, que fazia o jogo fechar logo ao abrir."
