@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/item_obliterator.json5"
+hash = "953cecc383b82e5e38f42c15d470e8b538286015a917dbf4b96a704c7293fa44"
+
+[[files]]
 file = "config/talk_balloons.json5"
 hash = "41c4d7d606d712cd08976e73c1f967fde1971114df0b97224fcbd7482c2af3a0"
 
@@ -63,6 +67,11 @@ hash = "addc7d09e387a3e35f6bb7e8e79b679a14a55c7a109c1aeb22aa5b853d8a4728"
 metafile = true
 
 [[files]]
+file = "mods/Item-Obliterator-NeoForge-MC1.20.1-2.3.1.pw.toml"
+hash = "2722bb33d6fb8d2e6b7c410b9e0e73e215ce6abd5de60e4b5feab78e3c6c8dda"
+metafile = true
+
+[[files]]
 file = "mods/Jade-1.20.1-Forge-11.13.3.pw.toml"
 hash = "c6ecbd26630c09a9162716d3854dce328578a1f55937e0ee97c17cb12adbdfcb"
 metafile = true
@@ -84,6 +93,11 @@ metafile = true
 [[files]]
 file = "mods/MouseTweaks-forge-mc1.20.1-2.25.1.pw.toml"
 hash = "546741f2c93fd0e23a7dc9ecd6b3550821a4634616292230d1347f1480bb465b"
+metafile = true
+
+[[files]]
+file = "mods/Necronomicon-Forge-1.6.0+1.20.1.pw.toml"
+hash = "53bdf0642577306b866eda1ffed1a698de6ccb214d1b3c03947a299961f48ca9"
 metafile = true
 
 [[files]]
