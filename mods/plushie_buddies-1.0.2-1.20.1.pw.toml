@@ -1,0 +1,12 @@
+name = "plushie_buddies-1.0.2-1.20.1"
+filename = "plushie_buddies-1.0.2-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5hoSWfrw/versions/Q4klVI3F/plushie_buddies-1.0.2-1.20.1.jar"
+hash-format = "sha1"
+hash = "4ed5f81c867460e38179daa3e847a0d3162f118c"
+
+[update.modrinth]
+mod-id = "5hoSWfrw"
+version = "Q4klVI3F"
