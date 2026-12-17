@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "PDA 1.17.1",
+    "data": "17/12/2026",
+    "texto": "• O visor de campo agora mostra o portal: nome, carga da célula encaixada e quantas viagens ela ainda paga.\n• Ícone do portal arrumado no inventário."
+  },
+  {
     "titulo": "PDA 1.17.0: Portais de Translocação",
     "data": "17/12/2026",
     "texto": "• Os Waystones saíram. No lugar entram os Portais de Translocação do Projeto, colocados pela staff.\n• Clique num portal para descobri-lo e ver os destinos que você já conhece.\n• Para viajar, suba no pad do portal, escolha o destino e fique parado enquanto carrega. Levar dano ou sair do pad cancela.\n• Cada viagem gasta 25 de energia: primeiro da célula encaixada no portal, depois da sua bateria de cinto ou célula.\n• Para abastecer o portal, clique nele com uma célula de energia. Agachado com a mão vazia, você tira a célula."
