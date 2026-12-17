@@ -454,8 +454,8 @@ file = "mods/nenus_primal_plushies-1.1.0-forge-1.20.1.jar"
 hash = "dfd61fda6cb7be9a15ccb3f8a50370353d71f89895339bc32c3f8a1bf2ee84bd"
 
 [[files]]
-file = "mods/pdamod-1.20.1-1.16.2.jar"
-hash = "719590f4a4e88133d2c2c77f2c9b630413f3b058940b6803afd51947e2b1518f"
+file = "mods/pdamod-1.20.1-1.17.0.jar"
+hash = "1e0845797bc6224beab9f648fd31a58823013771b1176d547143875772eadc63"
 
 [[files]]
 file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
@@ -568,11 +568,6 @@ metafile = true
 [[files]]
 file = "mods/voicechat-forge-1.20.1-2.6.27.pw.toml"
 hash = "213c0f99d11cd6a47c4008841ebc35e949d06c2b71e2efb81b1e16930e5e0bf5"
-metafile = true
-
-[[files]]
-file = "mods/waystones-forge-1.20.1-14.1.21.pw.toml"
-hash = "6d271d4df752c9bae9e2b22319d01e8178fd0018bf6e22d95bd9886b42db28d6"
 metafile = true
 
 [[files]]

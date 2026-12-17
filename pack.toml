@@ -1,12 +1,12 @@
 name = "Projeto Elahaira"
 author = "Watery, Frutti Family"
-version = "2026.12.17-1812"
+version = "2026.12.17-2003"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ca6beb8d2ce8f5a702745d60f4e95971720b8d65d965f3db351bd3b70cc51a52"
+hash = "e51a1ae7e371cdac61043f9551fd74eb3f8b9491f4c31437b9b5c746634c20a6"
 
 [versions]
 minecraft = "1.20.1"
