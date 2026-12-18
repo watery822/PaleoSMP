@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "Launcher 2.0.2",
+    "data": "18/12/2026",
+    "texto": "• Corrige o jogo fechando sozinho logo ao abrir em computadores com vídeo AMD.\n• A telinha de progresso do Forge no começo do carregamento não aparece mais. É normal a janela ficar parada uns segundos."
+  },
+  {
     "titulo": "PDA 1.17.1",
     "data": "17/12/2026",
     "texto": "• O visor de campo agora mostra o portal: nome, carga da célula encaixada e quantas viagens ela ainda paga.\n• Ícone do portal arrumado no inventário."
