@@ -454,8 +454,8 @@ file = "mods/nenus_primal_plushies-1.1.0-forge-1.20.1.jar"
 hash = "dfd61fda6cb7be9a15ccb3f8a50370353d71f89895339bc32c3f8a1bf2ee84bd"
 
 [[files]]
-file = "mods/pdamod-1.20.1-1.18.1.jar"
-hash = "91b956b32d02d81197475f73d4e88a405d3d07717836495655e55ecfaef236ea"
+file = "mods/pdamod-1.20.1-1.19.0.jar"
+hash = "a3f84f2d6932abb7a77442b752aac21e988c72e41221721e3b045f90b35a11f8"
 
 [[files]]
 file = "mods/player-animation-lib-forge-1.0.2-rc1+1.20.pw.toml"
