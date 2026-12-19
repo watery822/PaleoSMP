@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "PDA 1.18.1",
+    "data": "19/12/2026",
+    "texto": "• O PDA aberto agora fica na mão certa em personagens customizados (CPM) pequenos ou grandes. Antes ele ficava flutuando longe das mãos."
+  },
+  {
     "titulo": "PDA 1.18.0: Hoverbikes",
     "data": "18/12/2026",
     "texto": "• Chegaram as hoverbikes do Projeto, em dois modelos: Militar, com duas turbinas grandes, e Exploração, com quatro turbinas. Por enquanto, quem entrega é a staff.\n• Para ligar, clique na moto com uma célula de energia. Clicar no capô tira a célula.\n• W e S aceleram e freiam, A e D deslizam, e a moto segue para onde você olha. Espaço salta e Ctrl dá um dash.\n• Cada moto tem dois baús: clique neles para abrir. Agachado + soco guarda a moto no inventário com tudo dentro.\n• Doca de Hoverbike: pare em cima para recarregar, pintar, dar nome e instalar módulos. Os módulos têm receita.\n• O farol acende sozinho no escuro."
