@@ -1,5 +1,10 @@
 [
   {
+    "titulo": "PDA 1.19.2: tablet na mão e correções",
+    "data": "21/12/2026",
+    "texto": "• O tablet não cobre mais a tela inteira, e em 3ª pessoa você levanta ele com as duas mãos. Os outros jogadores também veem.\n• O tablet ganhou o coelho da Elahaira no verso.\n• Na hoverbike, as mãos do piloto agora seguram o guidão, também em personagens customizados (CPM).\n• Ícones do inventário centralizados e com tamanho parecido.\n• A imagem do terminal não gira mais conforme o ângulo, a foto impressa parou de piscar e a moldura do mod aparece dentro da moldura do Minecraft."
+  },
+  {
     "titulo": "PDA 1.19.1: modelos novos",
     "data": "21/12/2026",
     "texto": "• Pen drive, tablet, tela, moldura e foto impressa ganharam modelos e texturas novos, feitos pela galera.\n• Telas e molduras lado a lado continuam formando uma peça só, agora sem emendas aparecendo.\n• A moldura sozinha mostra o fundo desenhado; juntando várias, o fundo fica liso."
