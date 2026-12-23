@@ -205,6 +205,11 @@ hash = "6fbf5d545bd063d67cab2a32d210d9eb015758876718970a750e42b5c344b3ff"
 metafile = true
 
 [[files]]
+file = "mods/athena-forge-1.20.1-3.1.2.pw.toml"
+hash = "d7d65e97c4c03f62a8ffafed1f20e9b9d6c2fc6ebb7f5d14579934422089ee1a"
+metafile = true
+
+[[files]]
 file = "mods/balm-forge-1.20.1-7.3.44.pw.toml"
 hash = "f9896d841d64162d3f13b59d3f9f960fb33faad4da00ac56f391329b96a41db6"
 metafile = true
@@ -227,6 +232,11 @@ metafile = true
 [[files]]
 file = "mods/cfm-forge-1.20.1-7.0.0-pre36.jar"
 hash = "5fdbc245003d2cb46b92eb9120d7bca7f03422628daed24c818baa195efe8663"
+
+[[files]]
+file = "mods/chipped-forge-1.20.1-3.0.7.pw.toml"
+hash = "9398582140257b6f19c0471ad03f5a42f66e3601029861822d9891adc7767217"
+metafile = true
 
 [[files]]
 file = "mods/citadel-2.6.3-1.20.1.pw.toml"
@@ -400,6 +410,11 @@ hash = "3c7e9cb3ea659da9b481417485ca1907352d54723e9ee04f229ad222ac566af6"
 metafile = true
 
 [[files]]
+file = "mods/malisisdoorsreborn-forge-1.20.1-1.0.5.pw.toml"
+hash = "8a49489e24da1e78bb99208fb17e2acac1ff30fb513cfcfe58300ab7754842c2"
+metafile = true
+
+[[files]]
 file = "mods/mcw-bridges-3.1.2-mc1.20.1forge.pw.toml"
 hash = "efe84163cf017ab6ac537fce8f02def0b94ecf9d2aaf0f2b8b0080f948129ac2"
 metafile = true
@@ -428,6 +443,10 @@ metafile = true
 file = "mods/mezz_config-1.20.1-forge-0.7.3.pw.toml"
 hash = "9d2fc53443e61b334079f61cf13aff135ec4fbb4048daf44917af49f566d0c84"
 metafile = true
+
+[[files]]
+file = "mods/moa-decor-science-1.20.1.jar"
+hash = "db35644bf85d1a82e3623b51fb51406ca2da6925388a682dd8351eb323256f96"
 
 [[files]]
 file = "mods/modernfix-forge-5.28.9+mc1.20.1.pw.toml"

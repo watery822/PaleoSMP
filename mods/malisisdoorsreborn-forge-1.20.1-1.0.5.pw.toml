@@ -1,0 +1,12 @@
+name = "malisisdoorsreborn-forge-1.20.1-1.0.5"
+filename = "malisisdoorsreborn-forge-1.20.1-1.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YCMUEMNi/versions/MkZ9H6uL/malisisdoorsreborn-forge-1.20.1-1.0.5.jar"
+hash-format = "sha1"
+hash = "193ea5ec8905c29599f21bfe029f69c65062649b"
+
+[update.modrinth]
+mod-id = "YCMUEMNi"
+version = "MkZ9H6uL"
